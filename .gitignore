@@ -1,0 +1,7 @@
+# Skompilowane pliki wykonywalne
+*.exe
+*.pdb
+
+# Pliki systemowe Windows
+Thumbs.db
+desktop.ini
